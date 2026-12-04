@@ -1,0 +1,1 @@
+ALTER TABLE `list_entries` ADD `updated_at` integer DEFAULT 0 NOT NULL;
